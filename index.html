@@ -1,0 +1,216 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Alcogotchi — Support & Privacy</title>
+  <meta name="description" content="Support and Privacy Policy for the Alcogotchi app." />
+  <meta property="og:title" content="Alcogotchi — Support & Privacy" />
+  <meta property="og:description" content="Support information and Privacy Policy for the Alcogotchi app." />
+  <meta property="og:type" content="website" />
+  <meta name="theme-color" content="#111827" />
+  <link rel="icon" href="icon.png" /> <!-- замените icon.png на путь к вашей иконке -->
+  <style>
+    :root{
+      --bg:#0b1020;          /* deep slate */
+      --panel:#111827;       /* cool gray-900 */
+      --muted:#9ca3af;       /* gray-400 */
+      --text:#e5e7eb;        /* gray-200 */
+      --accent:#8b5cf6;      /* violet-500 */
+      --accent-2:#f472b6;    /* pink-400 */
+      --radius:22px;
+      --maxw: 980px;
+    }
+    *{box-sizing:border-box}
+    html,body{height:100%}
+    body {
+      margin: 0;
+      font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Inter, "Helvetica Neue", Arial;
+      background: var(--bg); /* основной однотонный фон */
+      color: var(--text);
+      -webkit-font-smoothing: antialiased;
+      text-rendering: optimizeLegibility;
+      position: relative;
+    }
+
+    body::before {
+      content: "";
+      position: absolute;
+      top: 0; left: 0; right: 0; height: 220px;
+      background: radial-gradient(600px 300px at 30% 0%, rgba(139,92,246,0.45), transparent 70%);
+      pointer-events: none;
+      z-index: 0;
+    }
+    a{color:var(--accent)} a:hover{opacity:.9}
+    .wrap{max-width:var(--maxw); margin:0 auto; padding:24px; position:relative; z-index:1}
+    header{
+      position:sticky; top:0; z-index:10; backdrop-filter:saturate(180%) blur(10px);
+      background:linear-gradient(180deg, rgba(11,16,32,.95), rgba(11,16,32,.75));
+      border-bottom:1px solid rgba(148,163,184,.12)
+    }
+    .nav{display:flex; gap:18px; align-items:center; justify-content:space-between}
+    .brand{display:flex; gap:14px; align-items:center}
+    .logo img{width:42px; height:42px; border-radius:12px; display:block; box-shadow:0 8px 30px rgba(0,0,0,.35)}
+    .title{font-weight:700; letter-spacing:.2px}
+    .muted{color:var(--muted)}
+    .pill{display:inline-block; padding:8px 12px; border-radius:999px; background:#0f172a; border:1px solid rgba(148,163,184,.12); color:var(--muted); font-size:12px; text-decoration:none}
+    .pill:hover{opacity:.9}
+
+    .hero{display:grid; grid-template-columns: 88px 1fr; gap:18px; align-items:center; margin:28px 0}
+    .app-icon img{width:88px; height:88px; border-radius:24px; box-shadow:0 12px 40px rgba(0,0,0,.45); display:block}
+    .app-name{font-size:clamp(28px, 4vw, 40px); margin:0}
+    .subtitle{margin:6px 0 0; color:var(--muted)}
+
+    .card{background:linear-gradient(180deg, rgba(17,24,39,.85), rgba(17,24,39,.65)); border:1px solid rgba(148,163,184,.12); border-radius:var(--radius); padding:22px; box-shadow:0 20px 60px rgba(0,0,0,.35); margin:18px 0}
+    .card h2{margin:0 0 10px; font-size:22px}
+    .card p{margin:10px 0; line-height:1.65}
+    .stack{display:grid; gap:16px}
+
+    .footer{margin:40px 0 24px; color:var(--muted); font-size:14px; display:flex; justify-content:space-between; gap:12px; flex-wrap:wrap}
+
+    @media (max-width: 560px){
+      .hero{grid-template-columns: 72px 1fr}
+      .app-icon img{width:72px; height:72px; border-radius:20px}
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap nav">
+      <div class="brand">
+        <div class="logo">
+          <img src="icon.png" alt="Alcogotchi logo" /> 
+        </div>
+        <div>
+          <div class="title">Alcogotchi</div>
+          <div class="muted" style="font-size:12px">Interactive character app</div>
+        </div>
+      </div>
+      <nav>
+        <a class="pill" href="#privacy">Privacy Policy</a>
+        <a class="pill" href="#contact">Support</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section class="hero">
+      <div class="app-icon">
+        <img src="icon.png" alt="App icon" /> 
+      </div>
+      <div>
+        <h1 class="app-name">Alcogotchi</h1>
+        <p class="subtitle">Fictional simulation app with a virtual character you can name.</p>
+      </div>
+    </section>
+
+        <section class="card stack" aria-labelledby="about-app">
+      <h2 id="about-app">About the app</h2>
+      <p>
+        The app allows users to simulate giving different drinks to a virtual character. The type and amount of beverage selected influence the character’s mood and physical condition. All changes are shown visually in a cartoon-like style.
+      </p>
+      <p>
+        The application does not track, analyze, or recommend anything related to the user’s real-life alcohol consumption. It does not provide medical, legal, or health-related advice. All calculations and results apply only to the fictional character and are intended exclusively for entertainment purposes.
+      </p>
+    </section>
+
+    <section id="contact" class="card stack" aria-labelledby="support">
+      <h2 id="support">Support</h2>
+      <p>If you have questions, feedback, or need assistance, contact us at:</p>
+      <p><strong>Email:</strong> <a id="supportEmail" href="mailto:mars.corpint@gmail.com">mars.corpint@gmail.com</a></p>
+    </section>
+
+    <section id="privacy" class="card stack" aria-labelledby="privacy-title">
+      <h2 id="privacy-title">Privacy Policy</h2>
+      <p><em>Last updated: 10th of September, 2025</em></p>
+      <h3>1. Overview</h3>
+      <p>
+        This Privacy Policy explains what data the Alcogotchi app processes and how it is used. Alcogotchi is a fictional simulation app with a virtual character. Users can optionally upload a photo for analysis as part of the app’s core functionality.
+      </p>
+
+      <h3>2. Data We Process</h3>
+      <p><strong>Photos or images (optional).</strong> If you choose to upload an image for analysis, the image is securely transmitted to a third‑party processing service in order to generate a JSON response describing the detected content. We do not require images to use the app’s core features if you prefer not to upload them.</p>
+
+      <h3>3. Purpose of Processing</h3>
+      <p>
+        Images are processed <strong>solely to provide app functionality</strong> (content analysis and visual reactions of the fictional character). We do <strong>not</strong> use images for advertising, tracking, or personalization beyond the immediate feature you request.
+      </p>
+
+      <h3>4. Third‑Party Processor</h3>
+      <p>
+        For image analysis, the app uses a third‑party provider (currently, OpenAI’s API). That provider may temporarily process the image to return the analysis. We do not receive or store the original image on our own servers.
+      </p>
+
+      <h3>5. Storage and Retention</h3>
+      <p>
+        We do not store uploaded images on our servers. Images are transmitted to the processor for the time needed to generate the analysis response and are not retained by us. Any local content you create within the app is kept on your device unless you choose to delete the app or its data.
+      </p>
+
+      <h3>6. Data Sharing and Tracking</h3>
+      <p>
+        We do not sell your data. We do not use images or other data for cross‑app tracking or targeted advertising. Images are not linked to your identity by us.
+      </p>
+
+      <h3>7. Children’s Privacy</h3>
+      <p>
+        The app is intended for general audiences. If you are a parent or guardian and believe a child provided us with images or other data, please contact us to request deletion.
+      </p>
+
+      <h3>8. Security</h3>
+      <p>
+        We use reasonable technical and organizational measures to protect data in transit. However, no method of transmission over the Internet is 100% secure.
+      </p>
+
+      <h3>9. Your Choices</h3>
+      <p>
+        Uploading an image is optional. You can use the app without providing images. You may also delete the app to remove locally stored content on your device.
+      </p>
+
+      <h3>10. Contact</h3>
+      <p>
+        For privacy questions or requests, contact us at <a href="mailto:mars.corpint@gmail.com">mars.corpint@gmail.com</a>.
+      </p>
+
+      <h3>11. Contact via Email</h3>
+      <p>
+      When you contact us at <a href="mailto:mars.corpint@gmail.com">mars.corpint@gmail.com</a>, we receive your email address and the content of your message. We use this information solely to respond to your inquiry and to provide support. We do not sell this information or use it for advertising.
+      </p>
+      <p>
+      <strong>Legal basis (GDPR):</strong> legitimate interests (responding to user requests) and/or performance of a contract, where applicable.<br>
+      <strong>Retention:</strong> we keep support emails for up to 12 months (or longer if required by law or to resolve an issue), after which they are deleted.<br>
+      <strong>Sharing:</strong> messages may be processed by our email service provider for hosting and delivery (e.g., Google/Gmail).<br>
+      You can request deletion of your messages at any time by emailing us at <a href="mailto:mars.corpint@gmail.com">mars.corpint@gmail.com</a>.
+      </p>
+
+      <h3>12. Changes to this Policy</h3>
+      <p>
+        We may update this Policy from time to time. We will post the updated version on this page and update the “Last updated” date above.
+      </p>
+    </section>
+
+    <section class="card stack" aria-labelledby="legal">
+      <h2 id="legal">Disclaimer</h2>
+      <p>
+        Alcogotchi does not track, measure, or provide advice regarding real‑life alcohol consumption. It offers fictional, visual reactions of a virtual character for entertainment only and should not be relied upon for medical, legal, or health‑related decisions.
+      </p>
+    </section>
+
+    <div class="footer wrap">
+      <div>© 2025 Alcogotchi</div>
+      <div><a href="#privacy">Privacy Policy</a> · <a href="#contact">Support</a></div>
+    </div>
+  </main>
+
+  <script>
+    document.querySelectorAll('a[href^="#"]').forEach(a => {
+      a.addEventListener('click', e => {
+        const id = a.getAttribute('href');
+        if(id.length > 1){
+          const el = document.querySelector(id);
+          if(el){ e.preventDefault(); el.scrollIntoView({behavior:'smooth', block:'start'}); }
+        }
+      });
+    });
+  </script>
+</body>
+</html>
